@@ -6,5 +6,12 @@
   "assets": {
     "directory": "./public",
     "not_found_handling": "single-page-application"
-  }
+  },
+  // Producción en el dominio propio (Cloudflare crea el DNS y el certificado al desplegar)
+  "routes": [
+    { "pattern": "sgh.tmp.arrospide.dev", "custom_domain": true }
+  ],
+  // Vistas previas de cada rama/PR en workers.dev
+  "workers_dev": true,
+  "preview_urls": true
 }

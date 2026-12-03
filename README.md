@@ -41,11 +41,11 @@ npm run check      # comprueba la sintaxis del JavaScript
 
 ## Despliegue (Cloudflare Workers)
 
-`wrangler.jsonc` sirve `public/` como assets estáticos. Para desplegar automáticamente ([PRO-44](https://linear.app/proyectos-r2/issue/PRO-44)):
+Producción: **https://sgh.tmp.arrospide.dev**. `wrangler.jsonc` sirve `public/` como web estática, asocia ese dominio al Worker y activa las URL de vista previa en `workers.dev`. Para desplegar automáticamente ([PRO-44](https://linear.app/proyectos-r2/issue/PRO-44)):
 
 1. Cloudflare → Workers & Pages → Create → Import a repository → `segunda-hoja-web`.
-2. Build command vacío; deploy command `npx wrangler deploy`.
-3. Cada push a `main` publica la web y cada PR recibe una URL de preview.
+2. Build command vacío; deploy command `npx wrangler deploy`; activar los builds de otras ramas (`npx wrangler preview`).
+3. Cada push a `main` publica en `sgh.tmp.arrospide.dev` y cada PR recibe una URL de vista previa en `workers.dev`.
 
 ## Cómo trabajamos
 

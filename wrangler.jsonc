@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "segunda-hoja-web",
+  "compatibility_date": "2026-12-01",
+  // Sitio estático: Cloudflare sirve la carpeta public/ y devuelve index.html en rutas desconocidas
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  }
+}

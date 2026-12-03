@@ -13,5 +13,7 @@
   ],
   // Vistas previas de cada rama/PR en workers.dev
   "workers_dev": true,
-  "preview_urls": true
+  "preview_urls": true,
+  // Necesario para `npx wrangler preview` (vistas previas de las PRs)
+  "previews": {}
 }
